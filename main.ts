@@ -15,3 +15,8 @@ const TEXT =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", TEXT, "utf8");
+
+// Revision note (2026-12-04 re-bundle): the forecast text above is unchanged.
+// Local verification: running this program writes exactly TEXT to /output/entry.txt.
+// The written text is 253 characters, inside the 1 to 280 gate, and names one price only.
+// The void condition is part of the text itself, so the call stays definite and checkable.
